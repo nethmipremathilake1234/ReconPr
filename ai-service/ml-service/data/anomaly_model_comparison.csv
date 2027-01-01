@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_Score,PR_AUC,TN,FP,FN,TP
+Isolation Forest,0.91,1.0,0.75,0.8571428571428571,0.9932432432432432,64,0,9,27
+Rule-Based,0.91,1.0,0.75,0.8571428571428571,0.9932432432432432,64,0,9,27
+Supervised Random Forest,1.0,1.0,1.0,1.0,1.0,64,0,0,36

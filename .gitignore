@@ -1,0 +1,40 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# Node.js
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Machine learning generated files
+*.joblib
+*.pkl
+
+# IDE and operating system
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Python pip cache
+ai-service/ml-service/pip-cache/

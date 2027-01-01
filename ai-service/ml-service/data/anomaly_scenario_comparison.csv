@@ -1,0 +1,16 @@
+Model,Scenario,Total,Detected,Detection_Recall
+Isolation Forest,AmountMismatch,7,7,1.0
+Isolation Forest,DateMismatch,9,0,0.0
+Isolation Forest,Duplicate,8,8,1.0
+Isolation Forest,Matched,64,0,0.0
+Isolation Forest,Missing,12,12,1.0
+Rule-Based,AmountMismatch,7,7,1.0
+Rule-Based,DateMismatch,9,0,0.0
+Rule-Based,Duplicate,8,8,1.0
+Rule-Based,Matched,64,0,0.0
+Rule-Based,Missing,12,12,1.0
+Supervised Random Forest,AmountMismatch,7,7,1.0
+Supervised Random Forest,DateMismatch,9,9,1.0
+Supervised Random Forest,Duplicate,8,8,1.0
+Supervised Random Forest,Matched,64,0,0.0
+Supervised Random Forest,Missing,12,12,1.0
